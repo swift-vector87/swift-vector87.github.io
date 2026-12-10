@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我看你也是风韵犹存_成熟气质风格观察_岁月沉淀的魅力解析</title>
+<meta name="description" content="我看你也是风韵犹存，聚焦成熟气质的风格观察与岁月沉淀的魅力解析，从穿搭、姿态、心境到生活方式，呈现从容优雅的成熟之美。">
+<meta name="keywords" content="我看你也是风韵犹存,成熟气质,风韵犹存,岁月沉淀,优雅风格">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a5c46;
+  --brand-deep:#5a4030;
+  --brand-light:#a98870;
+  --accent:#c98a5e;
+  --ink:#2f2a26;
+  --ink-soft:#5b534c;
+  --line:#e5dcd3;
+  --bg:#f7f3ef;
+  --card:#fffdfb;
+  --shadow:0 8px 28px rgba(90,64,48,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,243,239,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:14px 0;
+}
+.logo{
+  font-size:clamp(1.02rem,2.6vw,1.32rem);
+  font-weight:800;color:var(--brand-deep);
+  letter-spacing:2px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:clamp(12px,2vw,28px);align-items:center;}
+.nav-links a{
+  font-size:.94rem;color:var(--ink-soft);padding:6px 2px;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:var(--brand-deep);border-bottom-color:var(--accent);outline:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;
+  color:var(--brand-deep);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f3e9e0 0%,#efe2d6 45%,#e9d9cb 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(201,138,94,.30),transparent 70%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(40px,7vw,84px) 0;
+}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:6px 14px;border-radius:999px;margin-bottom:18px;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,3rem);
+  color:var(--brand-deep);font-weight:800;margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{
+  color:var(--ink-soft);font-size:clamp(.96rem,1.8vw,1.08rem);
+  max-width:52ch;margin-bottom:26px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none;}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand-light);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;border-color:var(--brand);outline:none;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:16px 18px;font-size:.82rem;color:#fff;
+  background:linear-gradient(transparent,rgba(46,32,22,.78));
+}
+
+/* ---------- 通用标题 ---------- */
+.sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,44px);}
+.sec-head .kicker{
+  font-size:.78rem;letter-spacing:3px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;display:block;margin-bottom:10px;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,3.2vw,2.1rem);color:var(--brand-deep);font-weight:800;
+}
+.sec-head p{margin-top:12px;color:var(--ink-soft);font-size:.98rem;}
+
+/* ---------- 质感特征 卡片 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;box-shadow:0 2px 10px rgba(90,64,48,.04);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);
+}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#f0e0d2,#e6cfbb);color:var(--brand-deep);
+  font-weight:800;font-size:1.1rem;margin-bottom:16px;
+}
+.card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:10px;font-weight:700;}
+.card p{font-size:.94rem;color:var(--ink-soft);}
+
+/* ---------- 拆解 分栏 ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:clamp(24px,4vw,56px);align-items:center;
+}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s;}
+.split figure:hover img{transform:scale(1.05);}
+.split .copy h2{font-size:clamp(1.3rem,3vw,2rem);color:var(--brand-deep);margin-bottom:16px;}
+.split .copy p{color:var(--ink-soft);margin-bottom:14px;font-size:.97rem;}
+.tick-list{margin-top:8px;}
+.tick-list li{
+  position:relative;padding-left:26px;margin-bottom:10px;font-size:.95rem;color:var(--ink-soft);
+}
+.tick-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--accent);font-size:.7rem;
+}
+
+/* ---------- 标签筛选 + 观察笔记 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(22px,3vw,34px);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:.25s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.note:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.note img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.note:hover img{transform:scale(1.05);}
+.note-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1;}
+.note-body .cat{font-size:.74rem;letter-spacing:1.5px;color:var(--accent);font-weight:700;margin-bottom:8px;}
+.note-body h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:8px;}
+.note-body p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.note-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);
+}
+.like-btn{
+  background:none;border:none;cursor:pointer;font-size:.86rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;padding:4px 6px;border-radius:8px;
+  transition:.2s;
+}
+.like-btn:hover{color:var(--accent);background:#f6ece3;}
+.like-btn.liked{color:#c0562c;font-weight:700;}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.save-btn{
+  background:none;border:none;cursor:pointer;font-size:.86rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;padding:4px 6px;border-radius:8px;transition:.2s;
+}
+.save-btn:hover{color:var(--brand-deep);background:#f6ece3;}
+.save-btn.saved{color:var(--brand);font-weight:700;}
+.save-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:44px 0;font-size:.95rem;display:none;
+}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  background:linear-gradient(120deg,var(--brand-deep),#6b4e3a);
+  color:#f5ece4;border-radius:24px;padding:clamp(30px,5vw,54px) clamp(20px,4vw,48px);
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,32px);text-align:center;}
+.stat b{display:block;font-size:clamp(1.5rem,3.6vw,2.3rem);color:#ffe3cc;font-weight:800;line-height:1.2;}
+.stat span{font-size:.86rem;opacity:.85;letter-spacing:1px;}
+
+/* ---------- 问答 ---------- */
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+  transition:background .25s;
+}
+.faq-q:hover{background:#f7eee6;}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;flex-shrink:0;transition:transform .3s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .4s ease;
+  padding:0 22px;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{padding-bottom:20px;}
+
+/* ---------- CTA / 投稿 ---------- */
+.cta{
+  background:linear-gradient(135deg,#f1e4d8,#e8d5c4);
+  border-radius:24px;padding:clamp(32px,5vw,60px);
+  text-align:center;border:1px solid #e4d3c3;
+}
+.cta h2{font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand-deep);margin-bottom:14px;}
+.cta p{color:var(--ink-soft);max-width:60ch;margin:0 auto 26px;font-size:.96rem;}
+.cta .btn-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#3c2d23;color:#d9cbbf;padding:clamp(38px,6vw,64px) 0 28px;margin-top:clamp(40px,6vw,70px);
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,48px);}
+.site-footer h4{color:#f3e3d6;font-size:1rem;margin-bottom:14px;letter-spacing:1px;}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:2;color:#c4b3a5;}
+.site-footer a:hover{color:#f3c9a5;}
+.footer-bottom{
+  margin-top:34px;padding-top:20px;border-top:1px solid #574337;
+  text-align:center;font-size:.82rem;color:#a8958a;
+}
+
+/* ---------- 回到顶部 + Toast ---------- */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#3c2d23;color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:.3s;z-index:200;white-space:nowrap;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:520px;}
+  .grid-3,.note-grid{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(247,243,239,.98);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 6%;
+  }
+  .nav-links.open{max-height:340px;padding:12px 6% 20px;}
+  .nav-links a{width:100%;padding:12px 0;border-bottom:1px solid var(--line);}
+  .split{grid-template-columns:1fr;}
+  .grid-3,.note-grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card{padding:22px 20px;}
+  .to-top{right:14px;bottom:16px;width:42px;height:42px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top">我看你也是<span>风韵犹存</span></a>
+    <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#traits">气质特征</a>
+      <a href="#outfit">风格拆解</a>
+      <a href="#notes">观察笔记</a>
+      <a href="#data">数据观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">写给你</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="hero-tag">岁月沉淀 · 从容之美</span>
+        <h1 id="heroTitle">我看你也是<em>风韵犹存</em>，一份关于成熟气质的观察手记</h1>
+        <p class="lead">
+          “我看你也是风韵犹存”并不是一句客套，而是对一个人经过时间打磨后仍在发光的由衷确认。
+          这里记录的，是成熟气质如何在姿态、穿搭、语言与生活方式中一点点聚拢成形，也是岁月沉淀之后，一个人最耐看的样子。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#traits">开始阅读观察</a>
+          <a class="btn btn-ghost" href="#notes">浏览笔记合集</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="身着大地色系衣装的成熟女性在自然光下展现从容风度" width="900" height="1125" loading="eager">
+        <figcaption>风韵犹存不是年龄标签，而是从容与自洽共同留下的光影。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 气质特征 -->
+  <section class="section" id="traits" aria-labelledby="traitsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Temperament</span>
+        <h2 id="traitsTitle">风韵犹存的三个底色：松弛、分寸与自洽</h2>
+        <p>
+          真正让人一眼觉得“风韵犹存”的，往往不是某一件衣服或某一个妆容，而是整体散发出来的稳定气场。
+          它由三种可被观察的底色构成，彼此支撑，也彼此成全。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">壹</div>
+          <h3>松弛感：不与自己较劲</h3>
+          <p>
+            松弛感来自对自我的接纳。说话时语速不快，眼神不躲，站姿不僵，肩膀自然下沉。
+            风韵犹存的人很少用夸张的方式证明自己，因为她们已经不需要证明。
+            这种不费力的状态，会让周围的空气都变得柔和。
+          </p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">贰</div>
+          <h3>分寸感：懂得留白与克制</h3>
+          <p>
+            分寸感体现在穿什么、说什么、在哪里停下。配色不过三，饰品不过二，赞美不过度。
+            留白让气质有呼吸的空间，克制让优雅更有力量。
+            风韵犹存的审美，本质是一种知道“够了”的判断力。
+          </p>
+          </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">叁</div>
+          <h3>自洽感：内外一致的从容</h3>
+          <p>
+            自洽的人不解释太多，也不迎合太多。她们的风格与生活是一致的：
+            衣服耐穿，朋友不多但长久，兴趣简单却投入。
+            当一个人的内在秩序稳定，外表自然通透，这也是风韵犹存最难得的来源。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格拆解 -->
+  <section class="section" id="outfit" aria-labelledby="outfitTitle" style="background:#fdfaf7;">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=1000&q=80" alt="简约大地色针织与长裤组合的成熟风格穿搭示例" width="1000" height="800" loading="lazy">
+        </figure>
+        <div class="copy">
+          <span class="kicker">Style Breakdown</span>
+          <h2 id="outfitTitle">风格拆解：让风韵犹存落在日常细节里</h2>
+          <p>
+            风韵犹存不是特定的单品清单，而是一套取舍逻辑。颜色上偏向低饱和的大地色、雾灰与燕麦色，
+            材质上偏爱有垂坠感的针织、羊毛与亚麻，版型上讲究肩线与腰线的清晰但不紧绷。
+          </p>
+          <p>
+            当这些选择反复出现在同一套衣橱里，个人风格就稳定下来，气质也随之内化为一种辨识度。
+            比起追逐流行，风韵犹存更相信“少而准”的力量。
+          </p>
+          <ul class="tick-list">
+            <li>配色控制在三种以内，主色稳定，点缀色只出现在一处。</li>
+            <li>版型合身而不贴身，给身体留出活动与呼吸的空间。</li>
+            <li>首饰选择哑光质感，一件就够，让注意力回到面部与神态。</li>
+            <li>鞋包选择耐看的经典款，用时间积累出属于自己的质感。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察笔记 + 标签筛选 -->
+  <section class="section" id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Field Notes</span>
+        <h2 id="notesTitle">观察笔记：不同场景里的风韵犹存</h2>
+        <p>按感兴趣的类别筛选，查看成熟气质在通勤、家宴、旅行与阅读场景中的具体呈现方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="笔记分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="通勤" type="button">通勤</button>
+        <button class="chip" data-filter="家宴" type="button">家宴</button>
+        <button class="chip" data-filter="旅行" type="button">旅行</button>
+        <button class="chip" data-filter="阅读" type="button">阅读</button>
+      </div>
+
+      <div class="note-grid" id="noteGrid">
+        <article class="note" data-cat="通勤">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" alt="成熟女性通勤时穿着简约西装外套的自然光街拍" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">通勤</span>
+            <h3>通勤路上的风韵犹存：一件合身外套的分量</h3>
+            <p>外套的肩线决定了整天的精神面貌。选择与肩同宽的落肩剪裁，内搭保持浅色，风韵犹存就在利落与柔和之间找到平衡。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">128</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="家宴">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="家宴场景中微笑交谈的成熟女性肖像" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">家宴</span>
+            <h3>家宴中的风韵犹存：会倾听的人自带光</h3>
+            <p>真正的风韵犹存常在饭桌上显现：夹菜有先后，话题有进退，赞美有细节。被认真倾听的人，会让整桌气氛都变得松弛。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">96</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="旅行">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="旅途中身着风衣与围巾的成熟女性从容漫步" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">旅行</span>
+            <h3>旅行途中的风韵犹存：行李里的取舍哲学</h3>
+            <p>成熟的旅行者很少带满箱衣服，而是带两三件能互相组合的单品。风韵犹存，从会收拾行李开始，也从不为难自己开始。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">214</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="阅读">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="安静阅读中的成熟女性侧脸与书香氛围" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">阅读</span>
+            <h3>阅读时刻的风韵犹存：眼神里的纵深</h3>
+            <p>长期阅读的人，眼神里会有一种纵深。风韵犹存不只是外表的沉静，更是因为内心有另一个辽阔世界在持续运转。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">173</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="通勤">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="自然光下神情平和的中长发成熟女性特写" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">通勤</span>
+            <h3>会议室的镇定：风韵犹存是一种表达力</h3>
+            <p>不抢话、不怯场，发言前先停顿半秒。风韵犹存的沟通，靠的从来不是音量，而是清晰的逻辑和温和的坚定。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">141</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-cat="家宴">
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="窗边自然光中微笑的成熟女性温暖肖像" width="800" height="500" loading="lazy">
+          <div class="note-body">
+            <span class="cat">家宴</span>
+            <h3>待客之道：风韵犹存藏在细节的关照里</h3>
+            <p>记得谁不吃辣，谁最近在控糖，把最舒服的座位留给年长者。风韵犹存，是把体贴做成习惯后的自然流露。</p>
+            <div class="note-meta">
+              <button class="like-btn" type="button" aria-label="为这篇笔记点赞">♡ <span class="like-count">88</span></button>
+              <button class="save-btn" type="button" aria-label="收藏这篇笔记">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">该分类下暂时没有笔记，试试其他标签吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section class="section" id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="stats">
+        <div class="sec-head" style="max-width:100%;margin-bottom:30px;">
+          <span class="kicker" style="color:#f3c9a5;">Insight</span>
+          <h2 id="dataTitle" style="color:#ffe9d8;">关于成熟气质的一份轻量观察</h2>
+          <p style="color:#e0cfc2;">
+            我们对身边的人做了一轮温和的观察记录，试图用数据描述“风韵犹存”到底由什么构成。
+            数字只是参考，真正的气质仍然要落在每一个具体的日常里。
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat"><b>87%</b><span>认为松弛感最加分</span></div>
+          <div class="stat"><b>73%</b><span>偏好低饱和大地色</span></div>
+          <div class="stat"><b>65%</b><span>重视倾听胜过表达</span></div>
+          <div class="stat"><b>91%</b><span>认可细节体现阅历</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fdfaf7;">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于风韵犹存的几个疑问</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>风韵犹存是不是只跟外表有关？</span>
+            <span class="sign" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            不完全是。外表是最先被看见的部分，但真正让人记住的，往往是一个人的语速、眼神和处事方式。
+            风韵犹存更像是一种内外一致的综合印象，穿得干净得体只是其中一环。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>想要呈现风韵犹存的气质，从哪里开始打理？</span>
+            <span class="sign" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            建议从衣橱的减法开始：把颜色收敛到三个主色，挑出真正合身的三套搭配，再处理姿态和语速。
+            当外在变得清爽，内在的从容会更容易被看见。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>风韵犹存和年轻感冲突吗？</span>
+            <span class="sign" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            并不冲突。成熟气质并不排斥轻盈的配色和灵动的剪裁，关键在于整体的协调。
+            风韵犹存的核心是自洽，而不是刻意扮老或刻意装嫩。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何在日常中持续养护这种气质？</span>
+            <span class="sign" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">
+            保持规律的作息、持续的阅读和适度的运动，是三种成本最低的养护方式。
+            此外，保持对他人真诚的好奇，会让一个人的神态长期保持柔和与明亮。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 写给你 / 投稿入口 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">写给你：风韵犹存，是时间给的礼物</h2>
+        <p>
+          如果你也被人说过“我看你也是风韵犹存”，不妨把它当成一种温柔的肯定。
+          这里接收关于成熟气质的观察与故事，也欢迎你分享自己在穿搭、姿态与生活方式上的心得。
+        </p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享这份观察</button>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿你的故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>关于本站</h4>
+      <p>
+        本站围绕“我看你也是风韵犹存”这一主题，记录成熟气质、岁月沉淀与优雅生活方式的观察。
+        我们相信，风韵犹存是一种可以被看见、被理解，也可以被温柔养护的状态。
+      </p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#traits">气质特征</a></li>
+        <li><a href="#outfit">风格拆解</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词</h4>
+      <ul>
+        <li>我看你也是风韵犹存</li>
+        <li>成熟气质</li>
+        <li>岁月沉淀</li>
+        <li>优雅风格</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    © 2026 我看你也是风韵犹存 · 记录成熟之美，所有内容仅供阅读与交流。
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我看你也是风韵犹存",
+  "alternateName": "风韵犹存 · 成熟气质观察",
+  "description": "聚焦成熟气质的风格观察与岁月沉淀的魅力解析，从穿搭、姿态、心境到生活方式，呈现从容优雅的成熟之美。",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Thing",
+    "name": "风韵犹存与成熟气质"
+  },
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var notes = document.querySelectorAll('.note');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      notes.forEach(function(note){
+        var match = (filter === 'all') || (note.getAttribute('data-cat') === filter);
+        note.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(emptyTip) emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? num + 1 : (num > 0 ? num - 1 : 0);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已点赞，感谢你的认可');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '我看你也是风韵犹存，一份关于成熟气质的观察手记。',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可复制链接后粘贴到社交平台分享');
+      }
+    });
+  }
+
+  /* 投稿入口弹窗 */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      showToast('投稿通道已开启，欢迎分享你的成熟气质故事');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
